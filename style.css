@@ -1,0 +1,91 @@
+*{box-sizing:border-box}
+:root{--ink:#162e30;--green:#00745d;--line:#dce4e1;--mint:#dcf6ea}
+body{margin:0;background:#f6f8f6;color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+button,a,input,summary{cursor:pointer;accent-color:var(--green)}
+button,a{font:inherit;color:inherit;background:none;border:0;text-align:left;font-weight:550;text-decoration:none;padding:8px;border-radius:8px}
+button:hover:not(:disabled),a:hover{color:var(--green);background:#ebf5ef}
+button:disabled{cursor:default}
+aside{width:268px;position:fixed;inset:0 auto 0 0;background:white;border-right:1px solid var(--line);padding:28px 18px;overflow:auto;z-index:2}
+.brand,.progress,aside>small{margin:0 10px}
+.brand{display:flex;align-items:center;gap:12px;font-size:19px;line-height:1.1;font-weight:750;letter-spacing:-.6px}
+.progress{font-size:13px;margin:32px 10px}
+strong{float:right;color:var(--green)}
+.bar{background:#e4ede8;height:7px;border-radius:10px;margin-top:10px;overflow:hidden}
+.bar i{display:block;background:#12a27e;height:100%;transition:width .25s}
+small{font:600 11px/1.4 ui-monospace,Menlo,monospace;letter-spacing:1.2px;color:var(--green)}
+aside>small{color:#738583}
+nav{margin-top:12px}
+nav button,.resources{display:flex;align-items:center;width:100%;padding:11px 12px;gap:13px;font-weight:500;font-size:14px;margin:2px 0}
+nav span{color:#879692;font:12px monospace}
+nav .active{background:var(--mint);color:#005a46;font-weight:700}
+.active span{color:inherit}
+.resources{border-top:1px solid var(--line);border-radius:0;margin-top:20px;padding-top:18px}
+main{margin-left:268px}
+header,footer,.tabs,.flow,.days,.end{display:flex;align-items:center}
+header,footer{justify-content:space-between;color:#617370;font-size:13px}
+header{background:white;border-bottom:1px solid var(--line);padding:14px 5%}
+header b,header button{color:var(--ink)}
+header button{border:1px solid var(--line);padding:7px 14px}
+.mobile{display:none}
+#page{width:90%;max-width:1080px;margin:30px auto}
+.hero{background:linear-gradient(115deg,#0c3033,#10433e);border-radius:18px;padding:32px 36px;color:white;position:relative;overflow:hidden;min-height:216px;display:flex;align-items:center}
+.hero div{position:relative;width:67%}
+.hero small,#result small{color:#88efc8}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(32px,3.4vw,52px);letter-spacing:-1.6px;line-height:1.1;margin:12px 0}
+h2{font-size:24px;line-height:1.3;letter-spacing:-.65px;margin:6px 0 10px}
+h3{margin:15px 0 8px}
+p{color:#495f60;line-height:1.65;max-width:78ch}
+.hero p,#result p{color:#d2e8e2}
+.art{position:absolute;right:0;width:35%;height:100%}
+.days{margin:18px 0 23px;gap:10px;align-items:stretch}
+.days button{flex:1;background:white;border:1px solid var(--line);padding:13px;font-size:13px;line-height:1.35;display:flex;flex-direction:column;border-radius:11px}
+.days small{display:block;margin-bottom:5px;font-size:10px;color:#697e7c}
+.days .current{border-color:#00896b;background:#e6f9ef;box-shadow:0 0 0 1px #00896b inset;color:#00624d}
+.current small{color:inherit}
+.tabs{gap:22px;border-bottom:1px solid #d2ddda;margin-bottom:20px}
+.tabs button{font-size:14px;display:flex;gap:8px;align-items:center;border-radius:0;padding:10px 4px 14px;color:#526763}
+.tabs span,#answers span{display:grid;place-items:center;background:#e5ebe8;border-radius:50%;width:23px;height:23px;font-size:12px;flex-shrink:0}
+.tabs .selected{border-bottom:3px solid var(--green);padding-bottom:11px;color:var(--green)}
+.selected span,.primary{background:var(--green);color:white}
+.note{margin-left:auto}
+.box,article,details,dialog{background:white;border:1px solid var(--line);border-radius:15px;padding:25px 29px;margin:16px 0;box-shadow:0 2px 3px #24352a03}
+.flow{gap:10px;margin:22px 0 13px}
+.flow button{flex:1;border:1px solid #cfded7;padding:12px;text-align:center;font-size:14px}
+.flow .lit{background:#e3f7ee;border-color:#009b77;color:var(--green)}
+em{color:#77988d;font-style:normal}
+#detail{font-size:14px}
+.sim{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;margin-top:20px}
+label{display:block;font-weight:550;font-size:14px;margin:10px 0;overflow:auto}
+label b,input[type=checkbox]{float:right;color:var(--green)}
+input[type=range]{width:98%;display:block}
+input[type=checkbox]{width:19px;height:19px}
+#result{background:#143737;border-radius:12px;padding:22px;color:white}
+#result h3{margin:6px 0;font-size:22px}
+#result p{font:13px/1.5 monospace;margin-top:16px}
+summary{font-weight:600}
+details p{margin-top:12px}
+.end{justify-content:flex-end;margin-top:18px}
+.primary{padding:12px 20px}
+.primary:hover:not(:disabled){color:white;background:#045745}
+footer{margin:24px 0}
+footer button:disabled{opacity:.35}
+#answers button,dialog a,dialog button:not(.close){display:flex;width:100%;border:1px solid var(--line);gap:14px;align-items:center;padding:14px;margin-top:12px}
+#feedback div:first-child{padding:18px;margin-top:20px;border-radius:10px}
+.right{background:var(--mint);color:#005847}
+.wrong{background:#fff0e7;color:#8b4525}
+dialog{margin:auto;width:min(520px,92%);max-height:85vh;color:inherit}
+dialog::backdrop{background:#11272878}
+.close{float:right;font-size:24px;padding:0 8px}
+textarea{width:100%;padding:12px;border:1px solid #91b6ab;border-radius:8px;height:180px;margin-top:12px;font:inherit}
+@media(max-width:1000px){aside{display:none}aside.open{display:block;box-shadow:0 0 0 100vw #142b2a55}.mobile{display:block}main{margin:0}}
+@media(max-width:670px){header{font-size:11px;gap:8px}header button{padding:6px;white-space:nowrap}#page{margin:16px auto}.hero,.box,article,details{padding:19px}.hero div{width:100%}.art{width:100px;height:65px;top:0;right:-4px}.hero p{font-size:14px}.days{gap:6px;overflow:auto;padding-bottom:4px}.days button{min-width:117px;padding:10px}.tabs{gap:6px;justify-content:space-between}.tabs button{font-size:12px;gap:4px}.note{margin-left:0}.sim{grid-template-columns:1fr;gap:8px}.flow{display:grid;grid-template-columns:1fr 1fr}.flow em{display:none}.flow button{padding:8px 2px}footer{font-size:12px}h2{font-size:21px}}
+@media(max-width:1000px){
+ button,summary,.flow button,dialog a{min-height:44px}
+ textarea{font-size:16px}
+ input[type=range]{height:32px}
+ input[type=checkbox]{width:26px;height:26px}
+ aside{overscroll-behavior:contain}
+ .days{scroll-snap-type:x proximity}
+ .days button{scroll-snap-align:start}
+}
